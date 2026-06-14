@@ -1,0 +1,546 @@
+Lab4 API
+
+Version
+
+CURRENT
+
+
+
+Language
+
+cURL
+
+Documentation
+
+Lab4 API
+
+﻿
+
+
+
+GET
+
+http://localhost:3000/posts/1
+
+http://localhost:3000/users
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "user": {
+
+        "name": "tork Ahmed elzohry",
+
+        "email": "ahmed@gmail.com"
+
+    }
+
+}
+
+GET
+
+New request
+
+http://localhost:3000/users/3
+
+﻿
+
+
+
+GET
+
+New request
+
+http://localhost:3000/users/3
+
+﻿
+
+
+
+POST
+
+http://localhost:3000/users
+
+http://localhost:3000/users
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "user": {
+
+        "name": "tork ali",
+
+        "email": "torkAli@gmail.com"
+
+    }
+
+}
+
+GET
+
+http://localhost:3000/users
+
+http://localhost:3000/users
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "user": {
+
+        "name": "tork ali",
+
+        "email": "torkAli@gmail.com"
+
+    }
+
+}
+
+GET
+
+http://localhost:3000/users/1
+
+http://localhost:3000/users/1
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "user": {
+
+        "name": "tork ali",
+
+        "email": "torkAli@gmail.com"
+
+    }
+
+}
+
+GET
+
+http://localhost:3000/users/3
+
+http://localhost:3000/users/3
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "user": {
+
+        "name": "tork ali",
+
+        "email": "torkAli@gmail.com"
+
+    }
+
+}
+
+PATCH
+
+http://localhost:3000/users/1
+
+http://localhost:3000/users/1
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "user": {
+
+        "name": "tork ali ahmed",
+
+        "email": "torkAli@gmail.com"
+
+    }
+
+}
+
+DELETE
+
+http://localhost:3000/users/1
+
+http://localhost:3000/users/1
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "user": {
+
+        "name": "tork ali ahmed",
+
+        "email": "torkAli@gmail.com"
+
+    }
+
+}
+
+POST
+
+http://localhost:3000/posts
+
+http://localhost:3000/posts
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "post": {
+
+        "title": "First Post",
+
+        "body": "This is my first API post.",
+
+        "user_id": 2
+
+    }
+
+}
+
+GET
+
+http://localhost:3000/posts
+
+http://localhost:3000/posts
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "post": {
+
+        "title": "First Post",
+
+        "body": "This is my first API post.",
+
+        "user_id": 2
+
+    }
+
+}
+
+GET
+
+http://localhost:3000/posts/1
+
+http://localhost:3000/posts/1
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "post": {
+
+        "title": "First Post",
+
+        "body": "This is my first API post.",
+
+        "user_id": 2
+
+    }
+
+}
+
+POST
+
+http://localhost:3000/posts
+
+http://localhost:3000/posts
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "post": {
+
+        "title": "second Post",
+
+        "body": "This is my second API post.",
+
+        "user_id": 3
+
+    }
+
+}
+
+GET
+
+http://localhost:3000/posts
+
+http://localhost:3000/posts
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "post": {
+
+        "title": "second Post",
+
+        "body": "This is my second API post.",
+
+        "user_id": 3
+
+    }
+
+}
+
+PATCH
+
+http://localhost:3000/posts/1
+
+http://localhost:3000/posts/1
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "post": {
+
+        "title": "Updated Post Title"
+
+    }
+
+}
+
+DELETE
+
+http://localhost:3000/posts/1
+
+http://localhost:3000/posts/1
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "post": {
+
+        "title": "Updated Post Title"
+
+    }
+
+}
+
+GET
+
+http://localhost:3000/posts
+
+http://localhost:3000/posts
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "post": {
+
+        "title": "Updated Post Title"
+
+    }
+
+}
+
+PATCH
+
+http://localhost:3000/posts/2
+
+http://localhost:3000/posts/2
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "post": {
+
+        "title": "Updated Post Title"
+
+    }
+
+}
+
+DELETE
+
+http://localhost:3000/posts/2
+
+http://localhost:3000/posts/2
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "post": {
+
+        "title": "Updated Post Title"
+
+    }
+
+}
+
+GET
+
+http://localhost:3000/posts
+
+http://localhost:3000/posts
+
+﻿
+
+
+
+Body
+
+raw (json)
+
+json
+
+{
+
+    "post": {
+
+        "title": "third Post",
+
+        "body": "This is my third API post.",
+
+        "user_id": 1
+
+    }
+
+}
+
